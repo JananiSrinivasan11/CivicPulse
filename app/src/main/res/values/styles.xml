@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="RoundedButton">
+        <item name="android:background">@drawable/rounded_button_bg</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textColor">@color/colorSecondary</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="CustomTabText" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">12sp</item> <!-- or any size you prefer -->
+    </style>
+
+</resources>

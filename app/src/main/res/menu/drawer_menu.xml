@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_your_complaints"
+        android:title="Your Complaints" />
+    <item
+        android:id="@+id/nav_profile"
+        android:title="Profile" />
+    <item
+        android:id="@+id/nav_register_complaint"
+        android:title="Register Complaint" />
+    <item
+        android:id="@+id/nav_view_map"
+        android:title="View Map" />
+</menu>

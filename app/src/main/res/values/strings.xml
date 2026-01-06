@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Civic Pulse</string>
+    <string name="user_profile">User Profile</string>
+    <string name="civic_pulse">Civic Pulse</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="my_map_api_key">AIzaSyARjg4pXdLpDNUWCcve-Zrh6N2qv9YiiEA</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+        <string name="profile">Profile</string>
+        <string name="email_label">Email:</string>
+        <string name="hint_name">Name</string>
+        <string name="hint_address">Address</string>
+        <string name="hint_phone">Phone Number</string>
+        <string name="edit_name_desc">Edit Name</string>
+        <string name="edit_address_desc">Edit Address</string>
+        <string name="edit_phone_desc">Edit Phone</string>
+        <string name="save">Save</string>
+
+
+</resources>

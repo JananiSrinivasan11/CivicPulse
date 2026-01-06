@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#1976D2</color>  <!-- Blue -->
+    <color name="primaryDarkColor">#1565C0</color>
+    <color name="yellow">#FFC107</color>
+    <color name="green">#4CAF50</color>
+    <color name="red">#F44336</color>    <!-- Red -->
+    <color name="teal_700">#018786</color>
+    <color name="primaryColor">#1976D2</color>
+    <color name="secondaryColor">#03DAC5</color> <!-- Purple -->
+    <color name="backgroundColor">#F5F5F5</color>
+    <color name="textColor">#212121</color>
+    <color name="darkGray">#757575</color>
+    <color name="buttonColor">#0288D1</color>
+    <color name="buttonTextColor">#FFFFFF</color>
+    <color name="teal">#018786</color>
+    <color name="colorPrimary">#009688</color>         <!-- Teal 500 -->
+    <color name="colorPrimaryVariant">#00796B</color>  <!-- Teal 700 -->
+    <color name="colorOnPrimary">#FFFFFF</color>       <!-- Text on teal -->
+    <color name="colorSecondary">#4DB6AC</color>       <!-- Teal 300 -->
+    <color name="colorBackground">#FAFAFA</color>      <!-- Light background -->
+    <color name="colorOnBackground">#212121</color>    <!-- Dark text -->
+
+
+
+</resources>
